@@ -1,35 +1,50 @@
-Welcome to the Spring-basics wiki!
+### Spring Core Tutorials
 
+Spring Framework is based on two design principles – Dependency Injection and Aspect Oriented Programming. Please go through the below tutorials to learn about the core spring concepts with implementation examples.
 
-https://www.edureka.co/spring-framework
+### Spring 5
+Spring 5 was released in late 2017. Spring 5 brings a massive update to the Spring framework.
 
-https://docs.spring.io/spring/docs/4.3.12.RELEASE/spring-framework-reference/htmlsingle/
+### Spring WebFlux
+Spring WebFlux is the new module introduced in Spring 5. Spring WebFlux is the first step towards the reactive programming model in spring framework.
 
+### Spring Data JPA
+Spring Data JPA is part of the Spring Data family. Spring Data makes it easier to create Spring driven applications that use new ways to access data, such as non-relational databases, map-reduction frameworks, cloud services, as well as well-advanced relational database support.
 
+### Spring Annotations
+Spring Annotations
+A brief look at the most important annotations in spring framework.
 
-scope
+### Spring @Bean
+Spring @Bean Annotation is applied on a method to specify that it returns a bean to be managed by Spring context. Spring Bean annotation is usually declared in Configuration classes methods.
+Spring @Service
+Spring @Service annotation is a specialization of @Component annotation. Spring Service annotation can be applied only to classes. It is used to mark the class as a service provider.
 
-getter setter:
+### Spring @Component
+Spring Component annotation is used to denote a class as Component. It means that the Spring framework will autodetect these classes for dependency injection when annotation-based configuration and classpath scanning is used.
 
-private int id;
-private string name;
-private Address address;
+### Spring @RestController
+Spring RestController annotation is a convenience annotation that is itself annotated with @Controller and @ResponseBody. This annotation is applied to a class to mark it as a request handler.
 
-setter injection:
+### Spring @Controller
+Spring Controller annotation is a specialization of @Component annotation. Spring Controller annotation is typically used in combination with annotated handler methods based on the RequestMapping annotation.
 
-applicationContext.xml:
+### Spring @Repository
+Spring @Repository annotation is used to indicate that the class provides the mechanism for storage, retrieval, search, update and delete operation on objects.
 
-<bean id="student" class="com.javatpoint">
-<property name="address" value="51,vellore"></property>
-<property name="name" value="santhosh"></property>
-<property name="id" value="55"></property>
-</bean>
+### Spring @Configuration
+Spring @Configuration annotation is part of the spring core framework. Spring Configuration annotation indicates that the class has @Bean definition methods. So Spring container can process the class and generate Spring Beans to be used in the application.
 
+### Spring @Value
+Spring @Value annotation is used to assign default values to variables and method arguments. We can read spring environment variables as well as system variables using @Value annotation.
 
-main java:
+### Spring @PropertySource
+Spring @PropertySource annotation is used to provide properties file to Spring Environment. This annotation is used with @Configuration classes.
 
-IOC:
+### Spring @PostConstruct and @PreDestroy
+When we annotate a method in Spring Bean with @PostConstruct annotation, it gets executed after the spring bean is initialized.
 
-ClassPathxmlApplicaitonBean r= new ClassPathxmlApplicaitonBean("applicationConext.xml");
-Employee e=(Employee)factory.getBean("student");
-e.displayInfo();
+When we annotate a Spring Bean method with PreDestroy annotation, it gets called when bean instance is getting removed from the context.
+
+### Spring @Async
+Spring @Async annotation allows us to create asynchronous methods in spring. Let’s explore @Async in this tutorial on spring framework.
